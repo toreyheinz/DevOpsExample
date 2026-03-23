@@ -1,0 +1,52 @@
+# Phoenix Application Registry
+# Single source of truth for all deployed apps on your VPS
+#
+# After cloning this repo, update the defaults section with your server details,
+# then add your apps below.
+
+# Global defaults - applied to all apps unless overridden
+defaults:
+  user: dev
+  server: ssh.example.com       # SSH hostname for your VPS
+  vps_ip: "0.0.0.0"             # VPS IP address (used for DNS verification)
+  certbot_email: certs@example.com
+  erlang: "27.0"
+  elixir: "1.18.1-otp-27"
+  node: "22.11.0"
+
+# ─── App Definitions ──────────────────────────────────────────────────
+# Each app needs at minimum: repo, and one environment (production/staging)
+#
+# Fields:
+#   repo:       GitHub org/repo (used for git clone and gh repo create)
+#   path:       Full path to Phoenix app on your machine (omit if ~/Workspace/AppName)
+#   production/staging:
+#     domain:   Domain name for this environment
+#     port:     Port the Phoenix app binds to (4000-4099 range)
+#     db:       PostgreSQL database name
+#     branch:   Git branch to deploy from
+
+apps:
+  # Example: production-only app (no staging)
+  # myapp:
+  #   repo: myorg/MyApp
+  #   production:
+  #     domain: myapp.example.com
+  #     port: 4000
+  #     db: myapp_prod
+  #     branch: main
+
+  # Example: app with staging environment
+  # myapp:
+  #   repo: myorg/MyApp
+  #   path: /Users/me/projects/myapp    # optional: only if non-standard location
+  #   production:
+  #     domain: myapp.example.com
+  #     port: 4002
+  #     db: myapp_prod
+  #     branch: main
+  #   staging:
+  #     domain: myapp-staging.example.com
+  #     port: 4003
+  #     db: myapp_staging
+  #     branch: staging

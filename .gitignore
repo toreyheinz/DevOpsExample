@@ -1,0 +1,44 @@
+# Claude Code
+.claude/settings.local.json
+
+# Environment files
+.env
+.env.*
+*.env
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+*.crt
+*.pfx
+id_rsa*
+*.pgpass
+credentials.json
+secrets.yaml
+CREDENTIALS.md
+**/CREDENTIALS.md
+
+# Deployment artifacts
+*.tar.gz
+*.zip
+releases/
+_build/
+node_modules/
+.bundle/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
